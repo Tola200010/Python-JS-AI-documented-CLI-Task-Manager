@@ -1,0 +1,28 @@
+{
+    "Monday": [
+        {
+            "task": "First Task",
+            "status": "Done"
+        },
+        {
+            "task": "Task 1",
+            "status": "Pending"
+        }
+    ],
+    "Tuesday": [],
+    "Wednesday": [],
+    "Thursday": [],
+    "Friday": [
+        {
+            "task": "Task 2",
+            "status": "Pending"
+        },
+        {
+            "task": "Task 2",
+            "status": "Pending"
+        }
+    ],
+    "Saturday": [],
+    "Sunday": [],
+    "General": []
+}
